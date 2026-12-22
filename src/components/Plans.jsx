@@ -36,7 +36,7 @@ const plans = [
   },
   {
     name: "PLATINUM",
-    price: "6,499",
+    price: "6,999",
     meals: 60,
     description: "The premium campus dining experience.",
     features: [
